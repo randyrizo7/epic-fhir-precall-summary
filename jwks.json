@@ -1,0 +1,15 @@
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "key_ops": [
+        "verify"
+      ],
+      "n": "pNrD3EDC0q3qMn3Kt4XJMaTDpT6Qkj38oFRkPo5Zqk2IAtAneGDCkt9QZ8f6EZaAR50Kxelp3b73XOudy9X8Laqo8Z1Z0BpWwIfJALu-N7Hj4jbF1mBWrOxQxzVCRGwpuTbIGJotia8p_VWx5GVi6FO4MHtP8pxE-LtL-7TAulMKXKIIeSkBWsl-26esSk_u_0zjZBrrpbLOtzBNDbcRk_hMi8E_f8C79hMg5Se_0uAJZ72_AMWuEhCNAlGtX7-UQjyW5EG7qyTbQDXnZr-kKSlCkR0llZL0cR0TrNJqJF5l50GuChkWZPtGoOwe3Tubs2ljnLcZWq9sYHPO4vZekQ",
+      "e": "AQAB",
+      "kid": "precall-np-2026-11",
+      "use": "sig",
+      "alg": "RS384"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "retrieved_at": "2026-11-09T21:55:30Z",
+  "match_status": "matched",
+  "patient": {
+    "fhir_id": "erXuFYUfucBZaryVksYEcMg3",
+    "name": "Camila Maria Lopez",
+    "birth_date": "1987-09-12",
+    "gender": "female"
+  },
+  "active_medications": [
+    {
+      "id": "ePDJ.zsf3Jfg2.MKkAMgW9EcIbsaiB.y-OTrPS5v2h8Q3",
+      "name": "drospirenone-ethinyl estradiol (YAZ) 3-0.02 MG per tablet",
+      "dosage": "Take 1 tablet by mouth 1 (one) time each day.",
+      "authored_on": "2019-05-28"
+    }
+  ],
+  "active_problems": [
+    {
+      "id": "euDDjG6i1-OkhZii5APxOiw3",
+      "display": "PCOS (polycystic ovarian syndrome)",
+      "code": "69878008",
+      "system": "http://snomed.info/sct",
+      "onset": "2005-09-20"
+    }
+  ],
+  "warnings": []
+}
